@@ -38,11 +38,24 @@ function initNavigation() {
         lastScroll = currentScroll;
     }, { passive: true });
 
-    // Mobile toggle (basic functionality)
+    // Mobile toggle
     if (mobileToggle) {
+        const navLinks = document.querySelector('.nav__links');
+
         mobileToggle.addEventListener('click', () => {
             mobileToggle.classList.toggle('active');
-            // Could add mobile menu logic here
+            navLinks.classList.toggle('active');
+            document.body.style.overflow = document.body.style.overflow === 'hidden' ? '' : 'hidden';
+        });
+
+        // Close menu when clicking a link
+        const links = document.querySelectorAll('.nav__link');
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileToggle.classList.remove('active');
+                navLinks.classList.remove('active');
+                document.body.style.overflow = '';
+            });
         });
     }
 }
