@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Le Plaisir Marocain - Premium Halal Metzgerei, Boulangerie & Délicatessen in Leipzig. Authentisch marokkanisch, perfekt abgestimmt auf den deutschen Gaumen.">
+    <meta name="keywords"
+        content="Halal Metzgerei Leipzig, Marokkanische Boucherie, Merguez, Porterhouse, Boulangerie, Délicatessen">
+    <title>Le Plaisir Marocain | Boucherie • Boulangerie • Délicatessen</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="container">
+            <div class="nav__inner">
+                <a href="#" class="nav__logo">
+                    <img src="images/logo.png" alt="Le Plaisir Marocain" class="nav__logo-img">
+                </a>
+
+                <ul class="nav__links">
+                    <li><a href="#menu" class="nav__link">Menü</a></li>
+                    <li><a href="#selection" class="nav__link">Die Auswahl</a></li>
+                    <li><a href="#craft" class="nav__link">Das Handwerk</a></li>
+                    <li><a href="#chamber" class="nav__link">Unsere Welt</a></li>
+                    <li><a href="#contact" class="nav__link">Kontakt</a></li>
+                </ul>
+
+                <a href="#kontakt" class="nav__cta">Besuchen</a>
+
+                <!-- Language Switcher -->
+                <div class="nav__lang">
+                    <a href="index.html" class="nav__lang-btn active">DE</a>
+                    <span class="nav__lang-divider"></span>
+                    <a href="index-en.html" class="nav__lang-btn">EN</a>
+                </div>
+
+                <button class="nav__mobile-toggle" id="mobileToggle" aria-label="Menü öffnen">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero__background">
+            <img src="images/hero-wagyu.png" alt="Premium Halal Fleisch" loading="eager">
+        </div>
+        <div class="hero__overlay"></div>
+        <div class="hero__spotlight"></div>
+
+        <div class="hero__content">
+            <p class="hero__tagline">Boucherie • Boulangerie • Délicatessen</p>
+            <h1 class="hero__title">
+                <span>Le Plaisir</span>
+                <span class="text-gold">Marocain</span>
+            </h1>
+            <p class="hero__subtitle">Authentisch marokkanisch und doch perfekt abgestimmt auf den deutschen Gaumen.
+                Premium Halal-Fleischkunst in Leipzig.</p>
+            <a href="#selection" class="hero__cta">
+                <span>Entdecken Sie unsere Auswahl</span>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                        d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+            </a>
+        </div>
+
+        <div class="hero__scroll-indicator">
+            <span class="hero__scroll-text">Scroll</span>
+            <span class="hero__scroll-line"></span>
+        </div>
+    </section>
+
+    <!-- Menu Categories Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="menu__header" data-reveal>
+                <p class="menu__label">Unser Angebot</p>
+                <h2 class="menu__title">Entdecke unsere Welt</h2>
+                <p class="menu__subtitle">Von frischen Bowls bis traditionellem Gebäck – alles 100% Halal</p>
+            </div>
+
+            <div class="menu__grid">
+                <!-- Card 1: Build Your Own Bowl -->
+                <div class="menu__card" data-reveal>
+                    <span class="menu__card-number">01</span>
+                    <h3 class="menu__card-title">Deine Bowl – Mach se dir selbst!</h3>
+                    <p class="menu__card-text">Die Basis: Reis, Quinoa oder Couscous, da fangen wir an. Dann wählst du
+                        dein Halal-Fleisch (oder veggie), die Toppings und Saucen. Alles frisch, alles deins!</p>
+                </div>
+
+                <!-- Card 2: Signature Bowls -->
+                <div class="menu__card" data-reveal>
+                    <span class="menu__card-number">02</span>
+                    <h3 class="menu__card-title">Unsere Signature Bowls</h3>
+                    <p class="menu__card-text">Der Koch hat's drauf! Hier sind unsere besten Kreationen – perfekt
+                        abgestimmte Bowls mit den geilsten marokkanischen Aromen. Einfach aussuchen und Guten Appetit!
+                    </p>
+                </div>
+
+                <!-- Card 3: The Moroccan Experience -->
+                <div class="menu__card" data-reveal>
+                    <span class="menu__card-number">03</span>
+                    <h3 class="menu__card-title">Die Marokko-Vibes</h3>
+                    <p class="menu__card-text">Echtes Aroma, ohne Schischi. Wir bringen die Gewürze direkt aus Marokko
+                        auf den Teller. Harissa, Oliven, frische Minze – hier schmeckt's wie im Urlaub. Modern in der
+                        Bowl.</p>
+                </div>
+
+                <!-- Card 4: Quality & Halal -->
+                <div class="menu__card" data-reveal>
+                    <span class="menu__card-number">04</span>
+                    <h3 class="menu__card-title">Qualität & Das Halal-Ding</h3>
+                    <p class="menu__card-text">Verlass ist Verlass: Bei uns gibt's 100% Halal-Zertifikat fürs Fleisch.
+                        Wir gucken genau, wo's herkommt, und machen alles täglich frisch. Mit uns isst du sauber.</p>
+                </div>
+
+                <!-- Card 5: Sides & Bakes -->
+                <div class="menu__card" data-reveal>
+                    <span class="menu__card-number">05</span>
+                    <h3 class="menu__card-title">Kleine Sachen & Gebäck</h3>
+                    <p class="menu__card-text">Was Süßes muss mit! Holt euch unser Msemen (das ist das geile
+                        Fladenbrot), kleine herzhafte oder süße Teilchen. Passt perfekt zur Bowl oder einfach für
+                        zwischendurch.</p>
+                </div>
+
+                <!-- Card 6: Drinks & Tea -->
+                <div class="menu__card" data-reveal>
+                    <span class="menu__card-number">06</span>
+                    <h3 class="menu__card-title">Trinken & Tee-Ecke</h3>
+                    <p class="menu__card-text">Durstlöschen auf Marokkanisch. Dazu gehört natürlich unser frisch
+                        gebrühter Ataï (Minztee) und unsere hausgemachten Limos. Eiskalt oder schön warm, wie de magst.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Catering Section -->
+            <div class="menu__catering" data-reveal>
+                <svg class="menu__catering-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                        d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+                </svg>
+                <p class="menu__catering-subtitle">Extrawurst</p>
+                <h3 class="menu__catering-title">Catering & Events</h3>
+                <p class="menu__catering-text">Feiern oder Meeting? Wir liefern unsere 100% Halal Bowl-Menüs pünktlich
+                    und perfekt portioniert. Kein Stress, nur leckeres Essen. Sag uns einfach Bescheid!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Selection Section -->
+    <section class="selection" id="selection">
+        <div class="selection__header" data-reveal>
+            <p class="selection__label">Unsere Premium Auswahl</p>
+            <h2 class="selection__title">Spezialitäten des Hauses</h2>
+            <p class="selection__subtitle">Handverlesen, 100% Halal, bereit für Ihren Tisch</p>
+        </div>
+
+        <div class="selection__scroll-container">
+            <div class="selection__track" id="selectionTrack">
+                <!-- Card 1: Porterhouse -->
+                <article class="selection__card" data-parallax="0.05">
+                    <div class="selection__card-image">
+                        <img src="images/tomahawk.png" alt="Porterhouse Steak" loading="lazy">
+                        <div class="selection__card-overlay"></div>
+                    </div>
+                    <div class="selection__card-content">
+                        <span class="selection__card-label">Premium Cut</span>
+                        <h3 class="selection__card-title">Porterhouse</h3>
+                        <p class="selection__card-price">Preis auf Anfrage</p>
+                    </div>
+                    <div class="selection__card-story">
+                        <h4 class="selection__card-story-title">Die Geschichte</h4>
+                        <p class="selection__card-story-text">Unser Porterhouse vereint zwei edle Cuts in einem: zartes
+                            Filet und saftiges Roastbeef. Jedes Stück wird nach höchsten Halal-Standards ausgewählt.</p>
+                        <p class="selection__card-story-origin">100% Halal zertifiziert</p>
+                    </div>
+                </article>
+
+                <!-- Card 2: Merguez -->
+                <article class="selection__card" data-parallax="0.08">
+                    <div class="selection__card-image">
+                        <img src="images/ribeye.png" alt="Merguez" loading="lazy">
+                        <div class="selection__card-overlay"></div>
+                    </div>
+                    <div class="selection__card-content">
+                        <span class="selection__card-label">Hausspezialität</span>
+                        <h3 class="selection__card-title">Merguez</h3>
+                        <p class="selection__card-price">Traditionell & Modern</p>
+                    </div>
+                    <div class="selection__card-story">
+                        <h4 class="selection__card-story-title">Die Geschichte</h4>
+                        <p class="selection__card-story-text">Unsere Merguez werden nach traditionellem marokkanischem
+                            Rezept hergestellt. Eine besondere Variante wird in feinstes Kalbfleisch gehüllt.</p>
+                        <p class="selection__card-story-origin">Marokkanische Tradition</p>
+                    </div>
+                </article>
+
+                <!-- Card 3: Filet -->
+                <article class="selection__card" data-parallax="0.06">
+                    <div class="selection__card-image">
+                        <img src="images/filet-mignon.png" alt="Filet" loading="lazy">
+                        <div class="selection__card-overlay"></div>
+                    </div>
+                    <div class="selection__card-content">
+                        <span class="selection__card-label">Premium Cut</span>
+                        <h3 class="selection__card-title">Filet</h3>
+                        <p class="selection__card-price">Zarteste Qualität</p>
+                    </div>
+                    <div class="selection__card-story">
+                        <h4 class="selection__card-story-title">Die Geschichte</h4>
+                        <p class="selection__card-story-text">Das Filet ist das zarteste Stück vom Rind. Wir wählen nur
+                            die besten Stücke aus, die unseren strengen Qualitätsstandards entsprechen.</p>
+                        <p class="selection__card-story-origin">100% Halal zertifiziert</p>
+                    </div>
+                </article>
+
+                <!-- Card 4: Roastbeef -->
+                <article class="selection__card" data-parallax="0.07">
+                    <div class="selection__card-image">
+                        <img src="images/wagyu-striploin.png" alt="Roastbeef" loading="lazy">
+                        <div class="selection__card-overlay"></div>
+                    </div>
+                    <div class="selection__card-content">
+                        <span class="selection__card-label">Klassiker</span>
+                        <h3 class="selection__card-title">Roastbeef</h3>
+                        <p class="selection__card-price">Perfekt marmoriert</p>
+                    </div>
+                    <div class="selection__card-story">
+                        <h4 class="selection__card-story-title">Die Geschichte</h4>
+                        <p class="selection__card-story-text">Unser Roastbeef besticht durch seine feine Marmorierung
+                            und den intensiven Geschmack. Ideal zum Braten oder als Aufschnitt.</p>
+                        <p class="selection__card-story-origin">100% Halal zertifiziert</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <div class="selection__controls">
+            <button class="selection__control" id="scrollLeft" aria-label="Zurück">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 19l-7-7 7-7" />
+                </svg>
+            </button>
+            <button class="selection__control" id="scrollRight" aria-label="Weiter">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 5l7 7-7 7" />
+                </svg>
+            </button>
+        </div>
+    </section>
+
+    <!-- The Craft Section -->
+    <section class="craft" id="craft">
+        <div class="container">
+            <div class="craft__container">
+                <div class="craft__content" data-reveal="left">
+                    <p class="craft__label">Tradition & Handwerk</p>
+                    <h2 class="craft__title">Marokkanische Meisterkunst</h2>
+                    <p class="craft__description">
+                        Unter der Leitung von Jamal Eddine Mellouk vereinen wir authentisch marokkanische Tradition mit
+                        den höchsten deutschen Qualitätsstandards. Jedes Stück Fleisch wird von Hand ausgewählt und nach
+                        Halal-Richtlinien verarbeitet.
+                    </p>
+
+                    <div class="craft__timeline">
+                        <div class="craft__timeline-item" data-reveal>
+                            <span class="craft__timeline-year">Boucherie</span>
+                            <h4 class="craft__timeline-title">Die Metzgerei</h4>
+                            <p class="craft__timeline-text">Premium Halal-Fleisch, handverlesen und fachgerecht
+                                zubereitet.</p>
+                        </div>
+
+                        <div class="craft__timeline-item" data-reveal>
+                            <span class="craft__timeline-year">Boulangerie</span>
+                            <h4 class="craft__timeline-title">Die Bäckerei</h4>
+                            <p class="craft__timeline-text">Traditionelle marokkanische Backwaren und frisches Brot
+                                täglich.</p>
+                        </div>
+
+                        <div class="craft__timeline-item" data-reveal>
+                            <span class="craft__timeline-year">Délicatessen</span>
+                            <h4 class="craft__timeline-title">Feinkost</h4>
+                            <p class="craft__timeline-text">Handgemachte Antipasti und orientalische Spezialitäten.</p>
+                        </div>
+
+                        <div class="craft__timeline-item" data-reveal>
+                            <span class="craft__timeline-year">Bistro</span>
+                            <h4 class="craft__timeline-title">Frische Küche</h4>
+                            <p class="craft__timeline-text">Bowls, Sandwiches und frisch gepresste Säfte zum Genießen
+                                vor Ort.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="craft__visual" data-reveal="right">
+                    <div class="craft__image-container">
+                        <img src="images/ribeye.png" alt="Premium Halal Fleisch" class="craft__image">
+                        <div class="craft__image-frame"></div>
+                    </div>
+                    <div class="craft__floating-badge floating">
+                        <span class="craft__floating-badge-number">100%</span>
+                        <p class="craft__floating-badge-text">Halal Zertifiziert</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="craft__icons" data-reveal>
+                <div class="craft__icon-item">
+                    <svg class="craft__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                            d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                    </svg>
+                    <h4 class="craft__icon-title">Halal Zertifiziert</h4>
+                    <p class="craft__icon-text">100% nach islamischen Richtlinien</p>
+                </div>
+
+                <div class="craft__icon-item">
+                    <svg class="craft__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                            d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                    </svg>
+                    <h4 class="craft__icon-title">Mit Liebe gemacht</h4>
+                    <p class="craft__icon-text">Familienbetrieb mit Herz</p>
+                </div>
+
+                <div class="craft__icon-item">
+                    <svg class="craft__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                            d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                    </svg>
+                    <h4 class="craft__icon-title">Authentisch</h4>
+                    <p class="craft__icon-text">Marokkanische Tradition</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our World Section (formerly Dry-Aging Chamber) -->
+    <section class="chamber" id="chamber">
+        <div class="chamber__background">
+            <img src="images/dry-aging-chamber.png" alt="Unsere Welt" loading="lazy">
+        </div>
+        <div class="chamber__frost"></div>
+
+        <div class="container chamber__container">
+            <div class="chamber__header" data-reveal>
+                <p class="chamber__label">Das Erlebnis</p>
+                <h2 class="chamber__title">Unsere Welt</h2>
+                <p class="chamber__subtitle">Drei Säulen marokkanischer Genusskultur</p>
+            </div>
+
+            <div class="chamber__grid">
+                <div class="chamber__card" data-reveal>
+                    <svg class="chamber__card-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    <span class="chamber__card-value">Di-Sa</span>
+                    <span class="chamber__card-label">09:00 – 20:00 Uhr</span>
+                </div>
+
+                <div class="chamber__card" data-reveal>
+                    <svg class="chamber__card-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                    <span class="chamber__card-value">2</span>
+                    <span class="chamber__card-label">Standorte in Leipzig</span>
+                </div>
+
+                <div class="chamber__card" data-reveal>
+                    <svg class="chamber__card-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1"
+                            d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                    </svg>
+                    <span class="chamber__card-value">3</span>
+                    <span class="chamber__card-label">Konzepte unter einem Dach</span>
+                </div>
+            </div>
+
+            <div class="chamber__featured" data-reveal="scale">
+                <div class="chamber__featured-image">
+                    <img src="images/dry-aging-chamber.png" alt="Le Plaisir Marocain" loading="lazy">
+                    <div class="chamber__featured-glass"></div>
+                    <div class="chamber__featured-text">
+                        <h3 class="chamber__featured-title">Ein Geschmack von Marokko</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact/CTA Section -->
+    <section class="section" id="contact" style="background: var(--bg-primary); text-align: center;">
+        <div class="container">
+            <div data-reveal>
+                <p class="text-uppercase text-gold" style="margin-bottom: 1rem;">Besuchen Sie uns</p>
+                <h2 class="heading-display heading-lg" style="margin-bottom: 1.5rem;">Erleben Sie Le Plaisir Marocain
+                </h2>
+                <p class="text-muted"
+                    style="max-width: 600px; margin: 0 auto 2.5rem; font-size: 1.1rem; line-height: 1.8;">
+                    Besuchen Sie uns an einem unserer beiden Standorte in der Jahnallee, Leipzig. Wir freuen uns auf
+                    Sie!
+                </p>
+                <div style="display: flex; gap: 1.5rem; justify-content: center; flex-wrap: wrap;">
+                    <a href="https://www.instagram.com/leplaisirmarocain/" target="_blank" rel="noopener"
+                        class="hero__cta" style="animation: none; opacity: 1; transform: none;">
+                        <span>Folgen auf Instagram</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                            style="width: 16px; height: 16px;">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                        </svg>
+                    </a>
+                    <a href="https://maps.google.com/?q=Jahnallee+17+Leipzig" target="_blank" class="hero__cta"
+                        style="animation: none; opacity: 1; transform: none; background: transparent;">
+                        <span>Route planen</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <div class="footer__logo">
+                        <img src="images/logo.png" alt="Le Plaisir Marocain" class="footer__logo-img">
+                    </div>
+                    <p class="footer__tagline">
+                        Authentisch marokkanisch und doch perfekt abgestimmt auf den deutschen Gaumen. Boucherie,
+                        Boulangerie & Délicatessen in Leipzig.
+                    </p>
+                </div>
+
+                <div class="footer__column">
+                    <h4 class="footer__heading">Navigation</h4>
+                    <ul class="footer__links">
+                        <li><a href="#menu" class="footer__link">Menü</a></li>
+                        <li><a href="#selection" class="footer__link">Die Auswahl</a></li>
+                        <li><a href="#craft" class="footer__link">Das Handwerk</a></li>
+                        <li><a href="#chamber" class="footer__link">Unsere Welt</a></li>
+                        <li><a href="#contact" class="footer__link">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__column">
+                    <h4 class="footer__heading">Angebot</h4>
+                    <ul class="footer__links">
+                        <li><a href="#" class="footer__link">Boucherie</a></li>
+                        <li><a href="#" class="footer__link">Boulangerie</a></li>
+                        <li><a href="#" class="footer__link">Délicatessen</a></li>
+                        <li><a href="#" class="footer__link">Bistro & Bowls</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__column">
+                    <h4 class="footer__heading">Kontakt</h4>
+                    <div class="footer__contact-item">
+                        <svg class="footer__contact-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                        <span>Jahnallee 17 & 10<br>04177 Leipzig</span>
+                    </div>
+                    <div class="footer__contact-item">
+                        <svg class="footer__contact-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                        <span>Di – Sa: 09:00 – 20:00<br>So & Mo: Geschlossen</span>
+                    </div>
+                    <div class="footer__contact-item">
+                        <svg class="footer__contact-icon" xmlns="http://www.w3.org/2000/svg" fill="none"
+                            viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+                        </svg>
+                        <a href="https://www.instagram.com/leplaisirmarocain/" target="_blank" rel="noopener"
+                            style="color: var(--accent-gold);">@leplaisirmarocain</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copyright">© 2024 Le Plaisir Marocain. Alle Rechte vorbehalten.</p>
+                <div class="footer__legal">
+                    <a href="#impressum" class="footer__legal-link">Impressum</a>
+                    <a href="#datenschutz" class="footer__legal-link">Datenschutz</a>
+                    <a href="#agb" class="footer__legal-link">AGB</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>
