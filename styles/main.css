@@ -219,11 +219,11 @@ button {
 }
 
 .nav__logo-img {
-    height: 50px;
-    width: auto;
-    max-height: 50px;
-    max-width: 200px;
-    object-fit: contain;
+    height: 50px !important;
+    width: auto !important;
+    max-height: 50px !important;
+    max-width: 200px !important;
+    object-fit: contain !important;
 }
 
 .nav__links {
